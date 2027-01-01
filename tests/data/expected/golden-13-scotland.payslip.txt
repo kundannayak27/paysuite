@@ -1,0 +1,49 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-07-27 TO 2026-08-09
+--------------------------------------------
+PAYSLIP E6620    GRADE B2  SITE LDS1
+  BASIC PAY              80.00    1,209.60
+  OVERTIME               30.25      686.07
+  NIGHT SUPPLEMENT        8.47       25.60
+  ALLOWANCES                          8.40
+  REST PREMIUM                       15.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,974.67
+  TAX                              -280.40
+  NI                               -119.57
+  PENSION                           -86.73
+  NET PAY                         1,487.97
+  YTD GROSS                       1,974.67
+  HOLIDAY BALANCE                    13.30
+--------------------------------------------
+PAYSLIP E3882    GRADE A2  SITE GLA1
+  BASIC PAY              63.45      831.41
+  OVERTIME               23.42      453.12
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,314.53
+  TAX                              -155.00
+  NI                                -66.76
+  PENSION                           -53.73
+  NET PAY                         1,039.04
+  YTD GROSS                       1,314.53
+  HOLIDAY BALANCE                    10.48
+--------------------------------------------
+PAYSLIP E5829    GRADE TR  SITE NCL1
+  BASIC PAY              42.92      433.46
+  OVERTIME               30.92      493.50
+  NIGHT SUPPLEMENT        0.58        1.17
+  REST PREMIUM                       30.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                         988.13
+  TAX                               -93.00
+  NI                                -40.65
+  PENSION                           -37.41
+  NET PAY                           817.07
+  YTD GROSS                         988.13
+  HOLIDAY BALANCE                     8.92
+--------------------------------------------
+AGENCY WORKERS
+  E91805       74.58
+REJECTED LINES 2
+PAYSLIPS                       3
+TOTAL NET               3,344.08

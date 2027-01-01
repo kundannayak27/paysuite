@@ -1,0 +1,10 @@
+PAYSUITE 6.0 LABOUR COSTING
+CC        HOURS    DIRECT    AGENCY    ONCOST     TOTAL
+1369      248.5     3,937         0       472     4,410
+2505       35.7       466         0        56       522
+9017        4.0        40         0         5        45
+TOTAL     288.2     4,444         0       533     4,977
+REJECTED
+  BAD TIMESTAMP        1
+  OVERLAP              3
+  UNKNOWN GRADE        1

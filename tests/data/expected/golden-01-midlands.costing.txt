@@ -1,0 +1,12 @@
+PAYSUITE 6.0 LABOUR COSTING
+CC        HOURS    DIRECT    AGENCY    ONCOST     TOTAL
+6712      129.5     2,493         0       299     2,792
+7842      142.1     2,115         0       254     2,369
+4916       87.5     1,432         0       172     1,604
+6324       67.2       932         0       112     1,044
+5025       16.5       228         0        27       255
+5254        7.6       114         0        14       128
+TOTAL     450.3     7,313         0       878     8,191
+REJECTED
+  BAD FORMAT           1
+  BAD TIMESTAMP        1

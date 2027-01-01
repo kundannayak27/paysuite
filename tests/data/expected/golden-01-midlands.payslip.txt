@@ -1,0 +1,70 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-01-26 TO 2026-02-08
+--------------------------------------------
+PAYSLIP E1537    GRADE S1  SITE MAN2
+  BASIC PAY             142.88    2,690.29
+  NIGHT SUPPLEMENT        0.08        0.31
+  CALL-IN TOP-UP          1.03       19.36
+  ALLOWANCES                         25.20
+  REST PREMIUM                       30.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       2,795.16
+  TAX                              -436.40
+  NI                               -185.21
+  PENSION                          -127.76
+  NET PAY                         2,045.79
+  YTD GROSS                       2,795.16
+  HOLIDAY BALANCE                    17.25
+--------------------------------------------
+PAYSLIP E12370   GRADE A2  SITE LON1
+  BASIC PAY              67.92      950.83
+  OVERTIME               12.15      255.15
+  NIGHT SUPPLEMENT        1.72        4.81
+  REST PREMIUM                       15.00
+  GROSS PAY                       1,225.79
+  TAX                              -138.20
+  NI                                -59.66
+  PENSION                           -49.29
+  NET PAY                           978.64
+  YTD GROSS                       1,225.79
+  HOLIDAY BALANCE                     9.67
+--------------------------------------------
+PAYSLIP E4213    GRADE B2  SITE BHM2
+  BASIC PAY              71.95    1,107.78
+  OVERTIME                0.57       13.79
+  GROSS PAY                       1,121.57
+  TAX                              -118.40
+  NI                                -51.32
+  PENSION                           -44.08
+  NET PAY                           907.77
+  YTD GROSS                      23,812.01
+  HOLIDAY BALANCE                    46.75
+--------------------------------------------
+PAYSLIP E51050   GRADE A1  SITE LDS1
+  BASIC PAY              67.38      822.76
+  OVERTIME               12.63      231.38
+  NIGHT SUPPLEMENT        1.82        4.43
+  CALL-IN TOP-UP          0.07        0.81
+  REST PREMIUM                       45.00
+  GROSS PAY                       1,104.38
+  TAX                              -115.20
+  NI                                -49.95
+  PENSION                           -43.22
+  NET PAY                           896.01
+  YTD GROSS                      22,297.25
+  HOLIDAY BALANCE                   123.90
+--------------------------------------------
+PAYSLIP E21520   GRADE B1  SITE BHM2
+  BASIC PAY              74.82    1,036.19
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,066.19
+  TAX                              -107.80
+  NI                                -46.89
+  PENSION                           -41.31
+  NET PAY                           870.19
+  YTD GROSS                      35,713.49
+  HOLIDAY BALANCE                    92.28
+--------------------------------------------
+REJECTED LINES 2
+PAYSLIPS                       5
+TOTAL NET               5,698.40

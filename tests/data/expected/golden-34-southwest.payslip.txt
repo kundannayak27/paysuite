@@ -1,0 +1,46 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-07-13 TO 2026-07-26
+--------------------------------------------
+PAYSLIP E4173    GRADE B1  SITE BHM2
+  BASIC PAY              80.00    1,116.12
+  OVERTIME               13.05      271.13
+  NIGHT SUPPLEMENT        4.83       13.53
+  CALL-IN TOP-UP          0.75       10.39
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,486.17
+  TAX                              -187.60
+  NI                                -80.49
+  PENSION                           -62.31
+  NET PAY                         1,155.77
+  YTD GROSS                       1,486.17
+  HOLIDAY BALANCE                    11.23
+--------------------------------------------
+PAYSLIP E33363   GRADE B1  SITE MAN1
+  BASIC PAY              62.02      858.95
+  OVERTIME               11.07      229.91
+  CALL-IN TOP-UP          1.10       15.24
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,134.10
+  TAX                              -120.80
+  NI                                -52.32
+  PENSION                           -44.71
+  NET PAY                           916.27
+  YTD GROSS                      15,306.03
+  HOLIDAY BALANCE                   124.07
+--------------------------------------------
+PAYSLIP E7744    GRADE A1  SITE BRS3
+  BASIC PAY              42.27      516.07
+  OVERTIME               13.57      248.47
+  REST PREMIUM                       30.00
+  GROSS PAY                         794.54
+  TAX                               -56.20
+  NI                                -25.16
+  PENSION                           -27.73
+  NET PAY                           685.45
+  YTD GROSS                      14,852.26
+  HOLIDAY BALANCE                    96.98
+--------------------------------------------
+REJECTED LINES 1
+PAYSLIPS                       3
+TOTAL NET               2,757.49

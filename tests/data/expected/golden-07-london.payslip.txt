@@ -1,0 +1,51 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-05-04 TO 2026-05-17
+--------------------------------------------
+PAYSLIP E1339    GRADE TR  SITE BRS3
+  BASIC PAY              80.00      872.26
+  OVERTIME               28.48      483.06
+  NIGHT SUPPLEMENT        1.22        2.52
+  CALL-IN TOP-UP          1.33       13.47
+  ALLOWANCES                         14.90
+  REST PREMIUM                       15.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,431.21
+  TAX                              -186.00
+  NI                                -76.09
+  PENSION                           -15.66
+  NET PAY                         1,153.46
+  YTD GROSS                      21,152.03
+  HOLIDAY BALANCE                   130.10
+--------------------------------------------
+PAYSLIP E5615    GRADE B1  SITE NCL1
+  BASIC PAY              61.00      844.84
+  OVERTIME                8.92      185.25
+  HOLIDAY PAY             9.13      252.99
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,313.08
+  TAX                              -154.80
+  NI                                -66.64
+  PENSION                           -53.65
+  NET PAY                         1,037.99
+  YTD GROSS                      21,278.61
+  HOLIDAY BALANCE                    51.03
+--------------------------------------------
+PAYSLIP E12238   GRADE B1  SITE MAN2
+  BASIC PAY              44.73      619.56
+  OVERTIME               12.27      254.84
+  NIGHT SUPPLEMENT        0.15        0.42
+  CALL-IN TOP-UP          1.70       23.55
+  REST PREMIUM                       15.00
+  GROSS PAY                         913.37
+  TAX                               -78.80
+  NI                                -34.66
+  PENSION                           -33.67
+  NET PAY                           766.24
+  YTD GROSS                         913.37
+  HOLIDAY BALANCE                     6.88
+--------------------------------------------
+AGENCY WORKERS
+  E9084        79.75
+REJECTED LINES 3
+PAYSLIPS                       3
+TOTAL NET               2,957.69

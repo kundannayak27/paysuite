@@ -1,0 +1,50 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-08-24 TO 2026-09-06
+--------------------------------------------
+PAYSLIP E52901   GRADE NT  SITE LON2
+  BASIC PAY              71.00    1,106.58
+  OVERTIME                9.65      226.68
+  HOLIDAY PAY             9.00      281.88
+  NIGHT SUPPLEMENT       82.78      451.79
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       2,096.93
+  TAX                              -303.80
+  NI                               -129.35
+  PENSION                           -92.85
+  NET PAY                         1,570.93
+  YTD GROSS                       2,096.93
+  HOLIDAY BALANCE                    10.82
+--------------------------------------------
+PAYSLIP E3916    GRADE A2  SITE LDS1
+  BASIC PAY              47.42      611.70
+  OVERTIME               42.57      823.67
+  HOLIDAY PAY             8.03      207.26
+  CALL-IN TOP-UP          1.07       13.77
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,686.40
+  TAX                              -225.80
+  NI                                -96.51
+  PENSION                           -72.32
+  NET PAY                         1,291.77
+  YTD GROSS                      17,334.75
+  HOLIDAY BALANCE                    86.83
+--------------------------------------------
+PAYSLIP E81687   GRADE B1  SITE GLA1
+  BASIC PAY              42.88      593.92
+  HOLIDAY PAY             8.03      222.53
+  NIGHT SUPPLEMENT        2.17        6.00
+  CALL-IN TOP-UP          0.73       10.16
+  REST PREMIUM                       45.00
+  GROSS PAY                         877.61
+  TAX                               -72.00
+  NI                                -31.80
+  PENSION                           -31.88
+  NET PAY                           741.93
+  YTD GROSS                      21,921.15
+  HOLIDAY BALANCE                    60.65
+--------------------------------------------
+AGENCY WORKERS
+  E9363        29.50
+REJECTED LINES 1
+PAYSLIPS                       3
+TOTAL NET               3,604.63

@@ -1,0 +1,51 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-04-06 TO 2026-04-19
+--------------------------------------------
+PAYSLIP E2806    GRADE B1  SITE BRS3
+  BASIC PAY              62.50      865.62
+  OVERTIME               12.73      264.54
+  HOLIDAY PAY             7.82      216.52
+  NIGHT SUPPLEMENT        2.50        6.93
+  CALL-IN TOP-UP          1.00       13.85
+  REST PREMIUM                       15.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,412.46
+  TAX                              -173.60
+  NI                                -74.59
+  PENSION                           -58.62
+  NET PAY                         1,105.65
+  YTD GROSS                      21,044.45
+  HOLIDAY BALANCE                   118.52
+--------------------------------------------
+PAYSLIP E7280    GRADE A1  SITE NCL1
+  BASIC PAY              39.87      486.78
+  OVERTIME               13.12      249.64
+  REST PREMIUM                       30.00
+  GROSS PAY                         766.42
+  TAX                               -51.00
+  NI                                -22.91
+  PENSION                           -26.32
+  NET PAY                           666.19
+  YTD GROSS                      24,350.15
+  HOLIDAY BALANCE                    98.40
+--------------------------------------------
+PAYSLIP E58949   GRADE A2  SITE BRS3
+  BASIC PAY              20.50      264.47
+  HOLIDAY PAY             3.00       77.40
+  CALL-IN TOP-UP          7.08       91.39
+  REST PREMIUM                       15.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                         478.26
+  TAX                                 0.00
+  NI                                  0.00
+  PENSION                           -11.91
+  NET PAY                           466.35
+  YTD GROSS                         478.26
+  HOLIDAY BALANCE                     2.83
+--------------------------------------------
+AGENCY WORKERS
+  E9347        57.98
+  E9460        96.22
+REJECTED LINES 4
+PAYSLIPS                       3
+TOTAL NET               2,238.19

@@ -1,0 +1,53 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-03-09 TO 2026-03-22
+--------------------------------------------
+PAYSLIP E4370    GRADE B2  SITE GLA1
+  BASIC PAY              59.73      903.17
+  OVERTIME               70.98    1,609.90
+  NIGHT SUPPLEMENT        0.55        1.66
+  CALL-IN TOP-UP          0.07        1.01
+  ALLOWANCES                         14.90
+  REST PREMIUM                       15.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       2,575.64
+  TAX                              -394.60
+  NI                               -167.65
+  PENSION                          -116.78
+  NET PAY                         1,896.61
+  YTD GROSS                      25,869.72
+  HOLIDAY BALANCE                    27.78
+--------------------------------------------
+PAYSLIP E7354    GRADE A2  SITE BHM2
+  BASIC PAY              74.37      967.52
+  OVERTIME               15.08      291.87
+  NIGHT SUPPLEMENT        4.37       11.50
+  CALL-IN TOP-UP          0.72        9.25
+  ALLOWANCES                          8.40
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,363.54
+  TAX                              -164.40
+  NI                                -70.68
+  PENSION                           -56.18
+  NET PAY                         1,072.28
+  YTD GROSS                       5,967.27
+  HOLIDAY BALANCE                    15.30
+--------------------------------------------
+PAYSLIP E48921   GRADE TR  SITE NCL1
+  BASIC PAY              69.90      715.51
+  OVERTIME                9.47      173.38
+  NIGHT SUPPLEMENT        5.83       11.80
+  ALLOWANCES                         13.00
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                         988.69
+  TAX                               -93.20
+  NI                                -40.69
+  PENSION                           -37.43
+  NET PAY                           817.37
+  YTD GROSS                      20,667.40
+  HOLIDAY BALANCE                   119.58
+--------------------------------------------
+REJECTED LINES 1
+PAYSLIPS                       3
+TOTAL NET               3,786.26

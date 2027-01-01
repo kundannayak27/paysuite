@@ -1,0 +1,9 @@
+PAYSUITE 6.0 LABOUR COSTING
+CC        HOURS    DIRECT    AGENCY    ONCOST     TOTAL
+8460      169.2     2,959         0       355     3,314
+4916      176.1     1,434       999       352     2,784
+TOTAL     345.3     4,393       999       707     6,099
+REJECTED
+  BAD COST CENTRE      1
+  BAD SITE             1
+  OVERLAP              2

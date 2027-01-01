@@ -1,0 +1,61 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-06-15 TO 2026-06-28
+--------------------------------------------
+PAYSLIP E69866   GRADE TR  SITE LHR
+  BASIC PAY              80.00    1,008.41
+  OVERTIME               29.40      533.05
+  NIGHT SUPPLEMENT        4.30       10.19
+  REST PREMIUM                       15.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,596.65
+  TAX                              -208.60
+  NI                                -89.33
+  PENSION                           -67.83
+  NET PAY                         1,230.89
+  YTD GROSS                      40,941.29
+  HOLIDAY BALANCE                    46.70
+--------------------------------------------
+PAYSLIP E52629   GRADE NT  SITE MAN2
+  BASIC PAY              70.42    1,025.26
+  OVERTIME                7.42      161.98
+  NIGHT SUPPLEMENT        3.30       16.81
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,279.05
+  TAX                              -148.40
+  NI                                -63.92
+  PENSION                           -51.95
+  NET PAY                         1,014.78
+  YTD GROSS                      23,701.13
+  HOLIDAY BALANCE                    84.90
+--------------------------------------------
+PAYSLIP E20910   GRADE A2  SITE LON1
+  BASIC PAY              74.42    1,028.86
+  OVERTIME                4.62       96.95
+  NIGHT SUPPLEMENT        3.60        9.91
+  CALL-IN TOP-UP          1.20       16.79
+  REST PREMIUM                       45.00
+  GROSS PAY                       1,197.51
+  TAX                              -132.80
+  NI                                -57.40
+  PENSION                           -47.88
+  NET PAY                           959.43
+  YTD GROSS                      40,409.50
+  HOLIDAY BALANCE                    11.78
+--------------------------------------------
+PAYSLIP E31084   GRADE B1  SITE NCL1
+  BASIC PAY              72.17      999.50
+  OVERTIME                6.53      135.73
+  CALL-IN TOP-UP          1.13       15.70
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,180.93
+  TAX                              -129.60
+  NI                                -56.07
+  PENSION                           -47.05
+  NET PAY                           948.21
+  YTD GROSS                      34,779.68
+  HOLIDAY BALANCE                    96.75
+--------------------------------------------
+REJECTED LINES 3
+PAYSLIPS                       4
+TOTAL NET               4,153.31

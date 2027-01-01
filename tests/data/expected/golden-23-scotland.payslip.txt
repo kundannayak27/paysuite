@@ -1,0 +1,75 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-01-26 TO 2026-02-08
+--------------------------------------------
+PAYSLIP E35007   GRADE A1  SITE BRS3
+  BASIC PAY              44.23      540.09
+  OVERTIME               69.82    1,278.69
+  NIGHT SUPPLEMENT       97.02      236.94
+  CALL-IN TOP-UP          2.60       31.75
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       2,162.47
+  TAX                              -316.20
+  NI                               -134.59
+  PENSION                           -96.12
+  NET PAY                         1,615.56
+  YTD GROSS                       2,162.47
+  HOLIDAY BALANCE                    13.77
+--------------------------------------------
+PAYSLIP E2116    GRADE A2  SITE LON2
+  BASIC PAY              63.55      872.60
+  OVERTIME               27.33      577.41
+  NIGHT SUPPLEMENT        6.78       18.98
+  CALL-IN TOP-UP          1.47       20.53
+  ALLOWANCES                         13.00
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,577.52
+  TAX                              -218.40
+  NI                                -87.80
+  PENSION                             0.00
+  NET PAY                         1,271.32
+  YTD GROSS                      20,978.62
+  HOLIDAY BALANCE                   105.47
+--------------------------------------------
+PAYSLIP E1044    GRADE A1  SITE LON1
+  BASIC PAY              80.00    1,048.25
+  OVERTIME               17.18      337.48
+  NIGHT SUPPLEMENT        1.02        2.71
+  CALL-IN TOP-UP          0.33        4.44
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,467.88
+  TAX                              -184.20
+  NI                                -79.03
+  PENSION                           -61.39
+  NET PAY                         1,143.26
+  YTD GROSS                      26,240.27
+  HOLIDAY BALANCE                    27.23
+--------------------------------------------
+PAYSLIP E6506    GRADE A2  SITE NCL1
+  BASIC PAY              51.17      660.06
+  GROSS PAY                         660.06
+  TAX                               -30.80
+  NI                                -14.40
+  PENSION                           -21.00
+  NET PAY                           593.86
+  YTD GROSS                         660.06
+  HOLIDAY BALANCE                     6.18
+--------------------------------------------
+PAYSLIP E2871    GRADE TR  SITE MAN2
+  BASIC PAY              17.58      177.60
+  CALL-IN TOP-UP          1.17       11.79
+  GROSS PAY                         189.39
+  TAX                                 0.00
+  NI                                  0.00
+  PENSION                             0.00
+  NET PAY                           189.39
+  YTD GROSS                      15,872.46
+  HOLIDAY BALANCE                    90.37
+--------------------------------------------
+AGENCY WORKERS
+  E95581      104.27
+REJECTED LINES 6
+PAYSLIPS                       5
+TOTAL NET               4,813.39

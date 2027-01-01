@@ -1,0 +1,45 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-06-01 TO 2026-06-14
+--------------------------------------------
+PAYSLIP E1273    GRADE A1  SITE LDS1
+  BASIC PAY              70.13      867.33
+  OVERTIME               57.72    1,057.74
+  NIGHT SUPPLEMENT       10.68       26.08
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,981.15
+  TAX                              -294.40
+  NI                               -120.09
+  PENSION                           -23.55
+  NET PAY                         1,543.11
+  YTD GROSS                      14,481.88
+  HOLIDAY BALANCE                   112.93
+--------------------------------------------
+PAYSLIP E3009    GRADE NT  SITE NCL1
+  BASIC PAY              77.98    1,135.44
+  OVERTIME                2.85       62.24
+  NIGHT SUPPLEMENT        4.93       25.14
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,297.82
+  TAX                              -151.80
+  NI                                -65.42
+  PENSION                           -52.89
+  NET PAY                         1,027.71
+  YTD GROSS                       8,438.82
+  HOLIDAY BALANCE                    41.50
+--------------------------------------------
+PAYSLIP E76912   GRADE A1  SITE LDS1
+  BASIC PAY              65.40      798.54
+  OVERTIME               12.23      224.05
+  NIGHT SUPPLEMENT       70.52      172.23
+  GROSS PAY                       1,194.82
+  TAX                              -132.40
+  NI                                -57.18
+  PENSION                           -47.74
+  NET PAY                           957.50
+  YTD GROSS                      22,618.74
+  HOLIDAY BALANCE                    71.62
+--------------------------------------------
+REJECTED LINES 1
+PAYSLIPS                       3
+TOTAL NET               3,528.32

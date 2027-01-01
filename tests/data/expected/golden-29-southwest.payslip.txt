@@ -1,0 +1,35 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-05-04 TO 2026-05-17
+--------------------------------------------
+PAYSLIP E39127   GRADE A2  SITE LHR
+  BASIC PAY              47.50      679.71
+  OVERTIME               38.35      795.33
+  HOLIDAY PAY             7.45      208.60
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,713.64
+  TAX                              -230.80
+  NI                                -98.69
+  PENSION                           -73.68
+  NET PAY                         1,310.47
+  YTD GROSS                       1,713.64
+  HOLIDAY BALANCE                    11.27
+--------------------------------------------
+PAYSLIP E2267    GRADE B1  SITE BHM2
+  BASIC PAY              41.37      579.98
+  OVERTIME               14.65      304.35
+  HOLIDAY PAY             6.65      184.21
+  NIGHT SUPPLEMENT        0.52        1.43
+  REST PREMIUM                       30.00
+  GROSS PAY                       1,099.97
+  TAX                              -114.20
+  NI                                -49.59
+  PENSION                           -43.00
+  NET PAY                           893.18
+  YTD GROSS                      23,116.78
+  HOLIDAY BALANCE                    82.07
+--------------------------------------------
+AGENCY WORKERS
+  E9725       120.42
+REJECTED LINES 3
+PAYSLIPS                       2
+TOTAL NET               2,203.65

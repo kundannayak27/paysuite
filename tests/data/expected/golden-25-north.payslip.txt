@@ -1,0 +1,38 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-02-23 TO 2026-03-08
+--------------------------------------------
+PAYSLIP E8385    GRADE A1  SITE NCL1
+  BASIC PAY              57.83      706.16
+  NIGHT SUPPLEMENT       50.08      122.30
+  GROSS PAY                         828.46
+  TAX                               -62.80
+  NI                                -27.87
+  PENSION                           -29.42
+  NET PAY                           708.37
+  YTD GROSS                       9,188.28
+  HOLIDAY BALANCE                   122.23
+--------------------------------------------
+PAYSLIP E3678    GRADE A1  SITE GLA1
+  BASIC PAY              67.17      820.11
+  GROSS PAY                         820.11
+  TAX                               -61.20
+  NI                                -27.20
+  PENSION                           -29.01
+  NET PAY                           702.70
+  YTD GROSS                       5,984.23
+  HOLIDAY BALANCE                    25.35
+--------------------------------------------
+PAYSLIP E6405    GRADE TR  SITE BRS3
+  BASIC PAY              72.07      743.57
+  OVERTIME                1.65       25.00
+  GROSS PAY                         768.57
+  TAX                               -51.40
+  NI                                -23.08
+  PENSION                           -26.43
+  NET PAY                           667.66
+  YTD GROSS                         768.57
+  HOLIDAY BALANCE                     8.90
+--------------------------------------------
+REJECTED LINES 4
+PAYSLIPS                       3
+TOTAL NET               2,078.73

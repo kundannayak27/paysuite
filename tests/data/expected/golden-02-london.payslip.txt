@@ -1,0 +1,35 @@
+PAYSUITE 6.0 PAYSLIPS
+PERIOD 2026-02-09 TO 2026-02-22
+--------------------------------------------
+PAYSLIP E5570    GRADE TR  SITE BRS3
+  BASIC PAY              80.00      877.28
+  OVERTIME               19.47      305.16
+  NIGHT SUPPLEMENT        6.52       13.60
+  CALL-IN TOP-UP          2.02       20.37
+  ALLOWANCES                         19.50
+  REST PREMIUM                       45.00
+  ATTENDANCE BONUS                   30.00
+  GROSS PAY                       1,310.91
+  TAX                              -154.40
+  NI                                -66.47
+  PENSION                           -53.55
+  NET PAY                         1,036.49
+  YTD GROSS                       1,310.91
+  HOLIDAY BALANCE                    12.00
+--------------------------------------------
+PAYSLIP E2913    GRADE NT  SITE BRS3
+  BASIC PAY              41.80      608.61
+  NIGHT SUPPLEMENT       33.98      173.18
+  GROSS PAY                         781.79
+  TAX                               -53.80
+  NI                                -24.14
+  PENSION                           -27.09
+  NET PAY                           676.76
+  YTD GROSS                      20,970.35
+  HOLIDAY BALANCE                    45.05
+--------------------------------------------
+AGENCY WORKERS
+  E91695      121.60
+REJECTED LINES 8
+PAYSLIPS                       2
+TOTAL NET               1,713.25

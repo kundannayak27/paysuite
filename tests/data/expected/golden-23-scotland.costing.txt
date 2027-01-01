@@ -1,0 +1,12 @@
+PAYSUITE 6.0 LABOUR COSTING
+CC        HOURS    DIRECT    AGENCY    ONCOST     TOTAL
+9527      215.3     3,758       115       472     4,345
+1920      177.9     1,441     1,145       379     2,964
+7607       62.6       620       222       114       957
+4533       19.4       238         0        29       267
+TOTAL     475.1     6,057     1,482       994     8,533
+REJECTED
+  BAD COST CENTRE      3
+  CLOCK ORDER          1
+  DUPLICATE SHIFT      1
+  OVERLAP              1
